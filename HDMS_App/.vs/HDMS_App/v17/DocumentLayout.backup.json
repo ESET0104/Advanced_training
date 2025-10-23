@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dotnet\\HDMS_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79AEADE5-2B74-49E1-857A-8BDAD7460416}|HDMS_App.csproj|d:\\dotnet\\hdms_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79AEADE5-2B74-49E1-857A-8BDAD7460416}|HDMS_App.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79AEADE5-2B74-49E1-857A-8BDAD7460416}|HDMS_App.csproj|d:\\dotnet\\hdms_app\\data\\entities\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79AEADE5-2B74-49E1-857A-8BDAD7460416}|HDMS_App.csproj|solutionrelative:data\\entities\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79AEADE5-2B74-49E1-857A-8BDAD7460416}|HDMS_App.csproj|d:\\dotnet\\hdms_app\\data\\entities\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79AEADE5-2B74-49E1-857A-8BDAD7460416}|HDMS_App.csproj|solutionrelative:data\\entities\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79AEADE5-2B74-49E1-857A-8BDAD7460416}|HDMS_App.csproj|d:\\dotnet\\hdms_app\\data\\entities\\patients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79AEADE5-2B74-49E1-857A-8BDAD7460416}|HDMS_App.csproj|solutionrelative:data\\entities\\patients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79AEADE5-2B74-49E1-857A-8BDAD7460416}|HDMS_App.csproj|d:\\dotnet\\hdms_app\\data\\entities\\doctors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79AEADE5-2B74-49E1-857A-8BDAD7460416}|HDMS_App.csproj|solutionrelative:data\\entities\\doctors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Patients.cs",
+              "DocumentMoniker": "D:\\dotnet\\HDMS_App\\Data\\Entities\\Patients.cs",
+              "RelativeDocumentMoniker": "Data\\Entities\\Patients.cs",
+              "ToolTip": "D:\\dotnet\\HDMS_App\\Data\\Entities\\Patients.cs",
+              "RelativeToolTip": "Data\\Entities\\Patients.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:32:11.239Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Reports.cs",
+              "DocumentMoniker": "D:\\dotnet\\HDMS_App\\Data\\Entities\\Reports.cs",
+              "RelativeDocumentMoniker": "Data\\Entities\\Reports.cs",
+              "ToolTip": "D:\\dotnet\\HDMS_App\\Data\\Entities\\Reports.cs",
+              "RelativeToolTip": "Data\\Entities\\Reports.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:42:16.487Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1566065273:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Appointments.cs",
+              "DocumentMoniker": "D:\\dotnet\\HDMS_App\\Data\\Entities\\Appointments.cs",
+              "RelativeDocumentMoniker": "Data\\Entities\\Appointments.cs",
+              "ToolTip": "D:\\dotnet\\HDMS_App\\Data\\Entities\\Appointments.cs",
+              "RelativeToolTip": "Data\\Entities\\Appointments.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:44:20.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doctors.cs",
+              "DocumentMoniker": "D:\\dotnet\\HDMS_App\\Data\\Entities\\Doctors.cs",
+              "RelativeDocumentMoniker": "Data\\Entities\\Doctors.cs",
+              "ToolTip": "D:\\dotnet\\HDMS_App\\Data\\Entities\\Doctors.cs",
+              "RelativeToolTip": "Data\\Entities\\Doctors.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:26:05.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\dotnet\\HDMS_App\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\dotnet\\HDMS_App\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAC4BAAAAAAAAAAAswAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T06:18:26.687Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
